@@ -12,9 +12,10 @@ export const fetchRewards = async (page: number = 1, limit: number = 10): Promis
     
     const data = await response.json();
     
-    // Filter out rewards without images for more predictable data structure
+    // Filter out rewards without images and with null amounts
     const filteredResults = data.results?.filter((reward: Reward) => 
-      reward.pictures && reward.pictures.length > 0 && reward.pictures[0].image
+      reward.pictures && reward.pictures.length > 0 && reward.pictures[0].image &&
+      reward.amount !== null
     ) || [];
     
     return {

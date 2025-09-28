@@ -7,7 +7,7 @@ const PointsSummary: React.FC = () => {
   const { collectedRewards } = useSelector((state: RootState) => state.rewards);
   
   // Calculate total points collected
-  const totalPoints = collectedRewards.reduce((sum, reward) => sum + reward.needed_points, 0);
+  const totalPoints = collectedRewards.reduce((sum, reward) => sum + reward.amount, 0);
   
   return (
     <View style={styles.container}>

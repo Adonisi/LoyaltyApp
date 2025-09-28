@@ -7,7 +7,7 @@ export interface Picture {
 export interface Reward {
   id: string;
   name: string;
-  needed_points: number;
+  amount: number;
   pictures: Picture[];
   description?: string;
   isCollected?: boolean;
@@ -16,7 +16,7 @@ export interface Reward {
 export interface CollectedReward {
   id: string;
   name: string;
-  needed_points: number;
+  amount: number;
   pictures: Picture[];
   description?: string;
   collectedAt: string;

@@ -71,7 +71,7 @@ const RewardItem: React.FC<RewardItemProps> = memo(({
         </Text>
         
         <Text style={[styles.points, isCollected && showCollectButton && styles.collectedText]}>
-          {reward.needed_points} points
+          {reward.amount} points
         </Text>
         
         {reward.description && (
